@@ -1,0 +1,20 @@
+{
+  "name": "Scweet",
+  "package": "scweet",
+  "version": "1.0.0",
+  "title": "مكتبة Scweet للغة APL",
+  "description": "مكتبة Scweet للغة APL. كلمات عربية للغة APL تلف حزمة Scweet.",
+  "entry": "Scweet_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scweet"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "Scweet"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-Scweet"
+}
